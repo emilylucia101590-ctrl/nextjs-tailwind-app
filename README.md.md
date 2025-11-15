@@ -1,0 +1,1 @@
+echo "# uzx.next Next.js Project" >> README.md
